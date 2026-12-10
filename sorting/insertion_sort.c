@@ -1,39 +1,40 @@
-#include <stdio.h> // Function to perform insertion sort on an array
+#include <stdio.h>
 
-void insertion_sort(int arr[], int n) // Function to perform insertion sort on an array
+void insertion_sort(int arr[], int n)
 {
-    for (int i = 1; i < n; i++) // Iterate through each element of the array starting from the second element
+    for (int i = 1; i < n; i++)
     {
-        int key = arr[i];// Store the current element as key
-        int j = i - 1;// Initialize j to the index of the previous element
+        int key = arr[i];
+        int j = i - 1;
 
-        // Move elements of arr[0..i-1], that are greater than key,
-        // to one position ahead of their current position
-        while (j >= 0 && arr[j] > key) // While j is within bounds and the current element  is greater than the key
+        while (j >= 0 && arr[j] > key)
         {
-            arr[j + 1] = arr[j];// Shift the current element to the right
-            j--;// Decrement j to check the next element
+            arr[j + 1] = arr[j];
+            j--;
         }
-        arr[j + 1] = key;// Place the key in its correct position in the sorted portion of the array
+        arr[j + 1] = key;
     }
-    printf("Sorted array: \n");// Print the sorted array
-    for (int i = 0; i < n; i++) // Iterate through the sorted array
-    {
-        printf("%d ", arr[i]);// Print each element of the sorted array
-    }
-    printf("\n");
 }
 
-
-int main() // Main function to test the insertion sort implementation
+int main()
 {
-    int arr[] = {}; // Initialize an array with unsorted elements
-    scanf("%d", &arr[0]); // Read the number of elements in the array from user input
-    for (int i = 0; i < arr[0]; i++) // Loop to read the elements of the array from user input
+    int n;
+    printf("Enter number of elements: ");
+    scanf("%d", &n); // Read the size first into a separate variable
+
+    int arr[n]; // Allocate array with size n
+    printf("Enter %d elements: ", n);
+    for (int i = 0; i < n; i++)
     {
-        scanf("%d", &arr[i]); // Read each element of the array
+        scanf("%d", &arr[i]);
     }
-    int n = sizeof(arr) / sizeof(arr[0]); // Calculate the number of elements in the array
-    insertion_sort(arr, n); // Call the insertion sort function
-    return 0; // Return 0 to indicate successful execution
+
+    insertion_sort(arr, n);
+
+    printf("Sorted array: ");
+    for (int i = 0; i < n; i++)
+    {
+        printf("%d ", arr[i]);
+    }
+    return 0;
 }
