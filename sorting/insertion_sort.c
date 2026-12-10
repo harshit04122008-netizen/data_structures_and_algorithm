@@ -23,3 +23,17 @@ void insertion_sort(int arr[], int n) // Function to perform insertion sort on a
     }
     printf("\n");
 }
+
+
+int main() // Main function to test the insertion sort implementation
+{
+    int arr[] = {}; // Initialize an array with unsorted elements
+    scanf("%d", &arr[0]); // Read the number of elements in the array from user input
+    for (int i = 0; i < arr[0]; i++) // Loop to read the elements of the array from user input
+    {
+        scanf("%d", &arr[i]); // Read each element of the array
+    }
+    int n = sizeof(arr) / sizeof(arr[0]); // Calculate the number of elements in the array
+    insertion_sort(arr, n); // Call the insertion sort function
+    return 0; // Return 0 to indicate successful execution
+}
