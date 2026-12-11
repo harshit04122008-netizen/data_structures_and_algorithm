@@ -17,44 +17,40 @@ int main()
         printf("5.exit the program\n");
         printf("Enter your choice:");
         scanf("%d",&choice);
-        int a , b , c;
+        float a , b , c;
         switch (choice)
         {
         case 1:
-            printf("please enter integers\n");
             printf("enter the first number :");
-            scanf("%d", &a);
+            scanf("%f", &a);
             printf("\nenter the second number :");
-            scanf("%d", &b);
-            c = a+ b;
-            printf("\nThe sum of the two numbers is: %d \n", c);
+            scanf("%f", &b);
+            c = a + b;
+            printf("\nThe sum of the two numbers is: %.2f \n", c);
             break;
         case 2:
-            printf("please enter integers\n");
             printf("enter the first number :");
-            scanf("%d", &a);
+            scanf("%f", &a);
             printf("\nenter the second number :");
-            scanf("%d", &b);
+            scanf("%f", &b);
             c = a - b;
-            printf("\nThe differnce of the two numbers is: %d \n", c);
+            printf("\nThe differnce of the two numbers is: %.2f \n", c);
             break;
         case 3:
-            printf("please enter integers\n");
             printf("enter the first number :");
-            scanf("%d", &a);
+            scanf("%f", &a);
             printf("\nenter the second number :");
-            scanf("%d", &b);
+            scanf("%f", &b);
             c = a * b;
-            printf("\nThe multiplication of the two numbers is: %d \n", c);
+            printf("\nThe multiplication of the two numbers is: %.2f \n", c);
             break;
         case 4:
-            printf("please enter integers\n");
             printf("enter the first number :");
-            scanf("%d", &a);
+            scanf("%f", &a);
             printf("\nenter the second number :");
-            scanf("%d", &b);
-            float d = a / b;
-            printf("\nThe division of the two numbers is: %f \n", d);
+            scanf("%f", &b);
+            c = a / b;
+            printf("\nThe division of the two numbers is: %.2f \n", c);
             break;
         case 5 :
             i = 1;
