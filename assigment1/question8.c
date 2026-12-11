@@ -30,6 +30,7 @@ int main()
             scanf("%d",&m);
             int array1[i][j] = {};
             int array2[k][m] = {};
+            int array_sum[i][j] = {};
             if (i==k && j==m)
             {
                 for (int f = 0; f < i; f++)
@@ -44,11 +45,26 @@ int main()
                 {
                     for (int z = 0; z < j; z++)
                     {
-                        printf("Enter the element in the row %d and coloumn %d in the first matrix:", x, z);
+                        printf("Enter the element in the row %d and coloumn %d in the second matrix:", x, z);
                         scanf("%d", &array1[x][z]);
                     }
                 }
-                
+                for (int b = 0; b < i ; b++)
+                {
+                    for (int d = 0 ; d < j ; d++)
+                    {
+                        array_sum[b][d] = array1[b][d] + array2[b][d];
+                    }
+                }
+                printf("The required array is:\n");
+                for (int b = 0; b < i; b++)
+                {
+                    for (int d = 0; d < j; d++)
+                    {
+                        printf("%d ", array_sum[b][d]);
+                    }
+                    printf("\n");
+                }
             }
             else
             {
@@ -58,6 +74,7 @@ int main()
         }
         
         default:
+            printf("Invalid input");
             break;
         }
     }
