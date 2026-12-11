@@ -18,64 +18,125 @@ int main()
         {
         case 1:
         {
-            printf("CAUTION!!!");
-            printf("while giving the input for the matrix addition make sure \n that the rows of both the matrix and \n the coloumn of both the matrix match\n");
+            printf("CAUTION!!!\n");
+            printf("The rows and columns of both matrices must match for addition.\n");
             printf("Enter number of rows of the first matrix:");
-            scanf("%d",&i);
-            printf("\n Enter the number of coloumns of the first matrix:");
-            scanf("%d",&j);
-            printf("\n Enter the number of rows of the second matrix:");
-            scanf("%d",&k);
-            printf("\n Enter the number of coloums in the second matrix:");
-            scanf("%d",&m);
-            int array1[i][j] = {};
-            int array2[k][m] = {};
-            int array_sum[i][j] = {};
-            if (i==k && j==m)
+            scanf("%d", &i);
+            printf("Enter the number of columns of the first matrix:");
+            scanf("%d", &j);
+            printf("Enter the number of rows of the second matrix:");
+            scanf("%d", &k);
+            printf("Enter the number of columns of the second matrix:");
+            scanf("%d", &m);
+
+            if (i == k && j == m)
             {
+                int array1[i][j];
+                int array2[k][m];
+
                 for (int f = 0; f < i; f++)
                 {
                     for (int y = 0; y < j; y++)
                     {
-                        printf("Enter the element in the row %d and coloumn %d in the first matrix:", f, y);
+                        printf("Enter the element in row %d and column %d of the first matrix:", f, y);
                         scanf("%d", &array1[f][y]);
                     }
                 }
                 for (int x = 0; x < k; x++)
                 {
-                    for (int z = 0; z < j; z++)
+                    for (int z = 0; z < m; z++)
                     {
-                        printf("Enter the element in the row %d and coloumn %d in the second matrix:", x, z);
-                        scanf("%d", &array1[x][z]);
+                        printf("Enter the element in row %d and column %d of the second matrix:", x, z);
+                        scanf("%d", &array2[x][z]);
                     }
                 }
-                for (int b = 0; b < i ; b++)
-                {
-                    for (int d = 0 ; d < j ; d++)
-                    {
-                        array_sum[b][d] = array1[b][d] + array2[b][d];
-                    }
-                }
-                printf("The required array is:\n");
+
+                printf("The required matrix is:\n");
                 for (int b = 0; b < i; b++)
                 {
                     for (int d = 0; d < j; d++)
                     {
-                        printf("%d ", array_sum[b][d]);
+                        printf("%d ", array1[b][d] + array2[b][d]);
                     }
                     printf("\n");
                 }
             }
             else
             {
-                printf("Enter a value in which row1 = row 2 and coloum1 = coloumn2\n");
+                printf("Addition requires matching rows and matching columns.\n");
             }
             break;
         }
-        
+        case 2:
+        {
+            printf("CAUTION!!!\n");
+            printf("The number of columns in the first matrix must equal the number of rows in the second matrix.\n");
+            printf("Enter number of rows of the first matrix:");
+            scanf("%d", &i);
+            printf("Enter the number of columns of the first matrix:");
+            scanf("%d", &j);
+            printf("Enter the number of rows of the second matrix:");
+            scanf("%d", &k);
+            printf("Enter the number of columns of the second matrix:");
+            scanf("%d", &m);
+
+            if (j == k)
+            {
+                int array3[i][j];
+                int array4[k][m];
+                int array_multiplication[i][m];
+
+                for (int f = 0; f < i; f++)
+                {
+                    for (int y = 0; y < j; y++)
+                    {
+                        printf("Enter the element in row %d and column %d of the first matrix:", f, y);
+                        scanf("%d", &array3[f][y]);
+                    }
+                }
+                for (int x = 0; x < k; x++)
+                {
+                    for (int z = 0; z < m; z++)
+                    {
+                        printf("Enter the element in row %d and column %d of the second matrix:", x, z);
+                        scanf("%d", &array4[x][z]);
+                    }
+                }
+
+                for (int b = 0; b < i; b++)
+                {
+                    for (int d = 0; d < m; d++)
+                    {
+                        array_multiplication[b][d] = 0;
+                        for (int p = 0; p < j; p++)
+                            array_multiplication[b][d] += array3[b][p] * array4[p][d];
+                    }
+                }
+
+                printf("The required matrix is:\n");
+                for (int b = 0; b < i; b++)
+                {
+                    for (int d = 0; d < m; d++)
+                    {
+                        printf("%d ", array_multiplication[b][d]);
+                    }
+                    printf("\n");
+                }
+            }
+            else
+            {
+                printf("Multiplication requires columns of the first matrix to equal rows of the second matrix.\n");
+            }
+            break;
+        }
+        case 3:
+            a = 1;
+            printf("Exiting the program...");
+            break;
         default:
-            printf("Invalid input");
+            printf("Invalid input\n");
             break;
         }
     }
+    return 0;
 }
