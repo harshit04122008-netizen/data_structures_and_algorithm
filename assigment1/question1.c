@@ -1,4 +1,4 @@
-/*write a C program to find the factporial of a number*/
+/*Write a C program to compute the factorial of the given number ‘n’. */
 
 #include <stdio.h>
 
@@ -7,11 +7,18 @@ int main()
     int fact = 1, i, n;
     printf("enter the number to be calulated as a factrorial: ");
     scanf("%d", &n);
-    for (i = 1; i <= n; i++)
+    if (n > 0)
     {
-        fact = fact * i;
+        for (i = 1; i <= n; i++)
+        {
+            fact = fact * i;
+        }
+        printf("the factorial of the number %d is :", n);
+        printf("%d", fact);
     }
-    printf("the factorial of the number %d is :", n);
-    printf("%d", fact);
+    else
+    {
+        printf("please give a postive number as input");
+    }
     return 0;
 }
