@@ -15,14 +15,16 @@ void display();
 
 int main()
 {
+    int run = 0;
     int choice;
-    while (1)
+    while (run == 0)
     {
         printf("\n===== ORDERED LIST =====\n");
         printf("1. Insert\n");
         printf("2. Delete\n");
         printf("3. Display\n");
-        printf("4. Stop\n");
+        printf("4. Search\n");
+        printf("5. Stop\n");
         printf("\nEnter your choice: ");
         scanf("%d", &choice);
         switch (choice)
@@ -49,9 +51,24 @@ int main()
             break;
         }
         case 4:
+            int element;
+            printf("enter element to search for :");
+            scanf("%d",&element);
+            int ans = search(element);
+            if (ans == -1)
+            {
+                printf("element not found");
+            }
+            else
+            {
+                printf("the element is found in the position %d",ans+1);
+            }
+            break;
+        case 5:
         {
             printf("Program stopped.\n");
-            return 0;
+            run = 1;
+            break;
         }
         default:
         {
@@ -59,7 +76,6 @@ int main()
         }
         }
     }
-    printf("thank you for using the program");
     return 0;
 }
 
@@ -79,7 +95,7 @@ void insert(int element)
 {
     if (len == MAX)
     {
-        printf("List is full!\n");
+        printf("\nList is full!\n");
         return;
     }
     int position = len;
