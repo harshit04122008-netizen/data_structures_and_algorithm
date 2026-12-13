@@ -9,7 +9,7 @@ int main()
     scanf("%d",&n);
     if (n <= 0)
     {
-        printf("please netr a positive or an non zero number");
+        printf("please enter a positive or an non zero number");
     }
     else
     {
