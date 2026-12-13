@@ -59,6 +59,7 @@ int main()
         }
         }
     }
+    printf("thank you for using the program");
     return 0;
 }
 

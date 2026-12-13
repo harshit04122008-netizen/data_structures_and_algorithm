@@ -1,5 +1,5 @@
-/*Menu-driven C program to perform inserƟon, deleƟon, display and search
-operaƟons in an unordered array (unordered list).
+/*Menu-driven C program to perform insertion, deletion, display and search
+operations in an unordered array (unordered list).
 */
 #include <stdio.h>
 
