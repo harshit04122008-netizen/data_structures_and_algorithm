@@ -7,7 +7,7 @@ int main()
     int n , i ;
     printf("Pleade enter the total number of elements in the arrar");
     scanf("%d",&n);
-    if (n<=0)
+    if (n <= 0)
     {
         printf("please netr a positive or an non zero number");
     }
