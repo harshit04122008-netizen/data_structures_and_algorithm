@@ -45,7 +45,7 @@ int main()
                 }
                 else
                 {
-                    printf("Enter the number to be added: ");
+                    printf("\nEnter the number to be added: ");
                     scanf("%d", &p);
 
                     for (int j = len; j >= e; j--)
