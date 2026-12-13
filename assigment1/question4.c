@@ -7,7 +7,7 @@ int main()
     int n , i ;
     printf("Enter number of elements: ");
     scanf("%d", &n);
-    if (n<=0)
+    if (n <= 0)
     {
         printf("please enter a non negative or an non zero number");
     }
