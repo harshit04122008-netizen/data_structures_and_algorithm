@@ -6,30 +6,36 @@ int main()
 {
     int n , i ;
     printf("Enter number of elements: ");
-    scanf("%d", &n); // Read the size first into a separate variable
-
-    int arr[n]; // Allocate array with size n
-    for (i = 0; i < n; i++)
+    scanf("%d", &n);
+    if (n<=0)
     {
-        printf("enter the %d element of the array :", i + 1);
-        scanf("%d", &arr[i]);
+        printf("please enter a non negative or an non zero number");
     }
-    for (int a = 1; a < n; a++)
+    else
     {
-        int key = arr[a];
-        int j = a - 1;
-
-        while (j >= 0 && arr[j] > key)
+        int arr[n];
+        for (i = 0; i < n; i++)
         {
-            arr[j + 1] = arr[j];
-            j--;
+            printf("enter the %d element of the array :", i + 1);
+            scanf("%d", &arr[i]);
         }
-        arr[j + 1] = key;
-    }
-    printf("Sorted array: ");
-    for (int b = 0; b < n; b++)
-    {
-        printf("%d ", arr[b]);
+        for (int a = 1; a < n; a++)
+        {
+            int key = arr[a];
+            int j = a - 1;
+
+            while (j >= 0 && arr[j] > key)
+            {
+                arr[j + 1] = arr[j];
+                j--;
+            }
+            arr[j + 1] = key;
+        }
+        printf("Sorted array: ");
+        for (int b = 0; b < n; b++)
+        {
+            printf("%d ", arr[b]);
+        }
     }
     return 0;
 }
