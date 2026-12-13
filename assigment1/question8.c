@@ -29,7 +29,7 @@ int main()
             printf("Enter the number of columns of the second matrix:");
             scanf("%d", &m);
 
-            if (i == k && j == m)
+            if ((i == k && j == m) && (i > 0 && j > 0 && k > 0 && m > 0))
             {
                 int array1[i][j];
                 int array2[k][m];
@@ -61,6 +61,10 @@ int main()
                     printf("\n");
                 }
             }
+            else if (i <= 0 || j <= 0 || k <= 0 || m <= 0)
+            {
+                printf("Please enter an positive or an non zero number\n");
+            }
             else
             {
                 printf("Addition requires matching rows and matching columns.\n");
@@ -80,7 +84,7 @@ int main()
             printf("Enter the number of columns of the second matrix:");
             scanf("%d", &m);
 
-            if (j == k)
+            if ((j == k) && (i > 0 && j > 0 && k > 0 && m > 0))
             {
                 int array3[i][j];
                 int array4[k][m];
@@ -122,6 +126,10 @@ int main()
                     }
                     printf("\n");
                 }
+            }
+            else if (i <= 0 || j <= 0 || k <= 0 || m <= 0)
+            {
+                printf("Please enter an positive or an non zero number\n");
             }
             else
             {
