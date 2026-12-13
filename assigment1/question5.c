@@ -28,7 +28,7 @@ int main()
             if (arr[i] == search)
             {
                 found = 1;
-                printf("The element that you are searching for is found in the index %d", i);
+                printf("The element that you are searching for is found in the index %d or in the %d place ", i, i+1);
                 break;
             }
         }
