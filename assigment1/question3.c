@@ -5,7 +5,7 @@
 int main()
 {
     int n , i ;
-    printf("Pleade enter the total number of elements in the arrar");
+    printf("Please enter the total number of elements in the array:");
     scanf("%d",&n);
     if (n <= 0)
     {
@@ -16,10 +16,10 @@ int main()
         int sum[n] = {};
         for (i = 0; i < n; i++)
         {
-            printf("enter the %d element of the array", i + 1);
+            printf("enter the %d element of the array: ", i + 1);
             scanf("%d", &sum[i]);
         }
-        printf("calculating the sum of your array");
+        printf("calculating the sum of your array.....\n");
         int add = 0;
         for (i = 0; i < n; i++)
         {
