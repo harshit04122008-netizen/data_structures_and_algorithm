@@ -8,17 +8,18 @@ int main()
     while (a == 0)
     {
         int i, j, k, m;
+        printf("\n----matrix opertaions----\n");
         printf("1.matrix addition\n");
         printf("2.matrix multiplication\n");
         printf("3.Exit program\n");
         int choice;
-        printf("Enter the option with the number in the side of it:");
+        printf("\nEnter the option with the number in the side of it:");
         scanf("%d",&choice);
         switch (choice)
         {
         case 1:
         {
-            printf("CAUTION!!!\n");
+            printf("\nCAUTION!!!\n");
             printf("The rows and columns of both matrices must match for addition.\n");
             printf("Enter number of rows of the first matrix:");
             scanf("%d", &i);
@@ -38,7 +39,7 @@ int main()
                 {
                     for (int y = 0; y < j; y++)
                     {
-                        printf("Enter the element in row %d and column %d of the first matrix:", f, y);
+                        printf("Enter the element in row %d and column %d of the first matrix:", f+1, y+1);
                         scanf("%d", &array1[f][y]);
                     }
                 }
@@ -46,7 +47,7 @@ int main()
                 {
                     for (int z = 0; z < m; z++)
                     {
-                        printf("Enter the element in row %d and column %d of the second matrix:", x, z);
+                        printf("Enter the element in row %d and column %d of the second matrix:", x+1, z+1);
                         scanf("%d", &array2[x][z]);
                     }
                 }
@@ -73,7 +74,7 @@ int main()
         }
         case 2:
         {
-            printf("CAUTION!!!\n");
+            printf("\nCAUTION!!!\n");
             printf("The number of columns in the first matrix must equal the number of rows in the second matrix.\n");
             printf("Enter number of rows of the first matrix:");
             scanf("%d", &i);
@@ -94,7 +95,7 @@ int main()
                 {
                     for (int y = 0; y < j; y++)
                     {
-                        printf("Enter the element in row %d and column %d of the first matrix:", f, y);
+                        printf("Enter the element in row %d and column %d of the first matrix:", f+1, y+1);
                         scanf("%d", &array3[f][y]);
                     }
                 }
@@ -102,7 +103,7 @@ int main()
                 {
                     for (int z = 0; z < m; z++)
                     {
-                        printf("Enter the element in row %d and column %d of the second matrix:", x, z);
+                        printf("Enter the element in row %d and column %d of the second matrix:", x+1, z+1);
                         scanf("%d", &array4[x][z]);
                     }
                 }
